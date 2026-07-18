@@ -1,1 +1,2 @@
 # KiCAD_Project
+Custom PCB designed as part of a third-year Electronic Engineering design project. Responsible for the design and implementation of the robot's power subsystem, including voltage regulation, battery management, power distribution, connector selection, and PCB layout. The project followed an end-to-end engineering workflow from requirements analysis through schematic design, PCB routing, fabrication, assembly, and testing.
